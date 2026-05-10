@@ -1,0 +1,92 @@
+@model IEnumerable<InventoryManagement.Models.Supplier>
+
+@{
+    ViewData["Title"] = "Danh Sách Nhà Cung Cấp";
+}
+
+<div class="card mb-4">
+    <div class="card-body">
+        <div class="d-flex flex-column flex-md-row justify-content-between align-items-start align-items-md-center mb-4">
+            <div>
+                <h1 class="mb-1"><i class="fas fa-truck text-primary me-2"></i>Danh Sách Nhà Cung Cấp</h1>
+                @{
+                    var currentFilter = ViewData["CurrentFilter"] as string;
+                }
+                <p class="text-muted mb-0">
+                    @if (!string.IsNullOrWhiteSpace(currentFilter))
+                    {
+                        <text>Hiển thị <strong>@Model.Count()</strong> kết quả cho "@currentFilter".</text>
+                    }
+                    else
+                    {
+                        <text>Tổng cộng <strong>@Model.Count()</strong> nhà cung cấp.</text>
+                    }
+                </p>
+            </div>
+            <a asp-action="Create" class="btn btn-primary mt-3 mt-md-0">
+                <i class="fas fa-plus me-2"></i>Thêm Mới
+            </a>
+        </div>
+
+        <form asp-action="Index" method="get" class="row g-2 align-items-center mb-4">
+    <div class="col-md-8">
+        <div class="input-group">
+            <span class="input-group-text bg-white border-end-0"><i class="fas fa-search"></i></span>
+            <input type="search" name="searchString" value="@(ViewData["CurrentFilter"] ?? string.Empty)" class="form-control border-start-0" placeholder="Tìm kiếm nhà cung cấp theo tên hoặc địa chỉ" />
+        </div>
+    </div>
+    <div class="col-md-4 text-md-end">
+        <button type="submit" class="btn btn-primary me-2">
+            <i class="fas fa-search me-1"></i>Tìm kiếm
+        </button>
+        <a asp-action="Index" class="btn btn-outline-secondary">
+            <i class="fas fa-undo me-1"></i>Đặt lại
+        </a>
+    </div>
+</form>
+
+@if (!Model.Any())
+{
+    <div class="alert alert-info text-center">
+        <i class="fas fa-info-circle fa-2x mb-3"></i>
+        <h4>Không tìm thấy nhà cung cấp phù hợp</h4>
+        <p>Hãy thử thay đổi từ khóa tìm kiếm hoặc thêm nhà cung cấp mới.</p>
+    </div>
+}
+else
+{
+    <div class="table-responsive">
+        <table class="table table-hover">
+            <thead>
+                <tr>
+                    <th><i class="fas fa-building me-1"></i>@Html.DisplayNameFor(model => model.Tên)</th>
+                    <th><i class="fas fa-map-marker-alt me-1"></i>@Html.DisplayNameFor(model => model.ĐịaChỉ)</th>
+                    <th><i class="fas fa-phone me-1"></i>@Html.DisplayNameFor(model => model.ĐiệnThoại)</th>
+                    <th><i class="fas fa-envelope me-1"></i>@Html.DisplayNameFor(model => model.Email)</th>
+                    <th class="text-center"><i class="fas fa-cogs"></i></th>
+                </tr>
+            </thead>
+            <tbody>
+    @foreach (var item in Model) {
+                <tr>
+                    <td>@Html.DisplayFor(modelItem => item.Tên)</td>
+                    <td>@Html.DisplayFor(modelItem => item.ĐịaChỉ)</td>
+                    <td>@Html.DisplayFor(modelItem => item.ĐiệnThoại)</td>
+                    <td>@Html.DisplayFor(modelItem => item.Email)</td>
+                    <td class="text-center">
+                        <a asp-action="Edit" asp-route-id="@item.Id" class="btn btn-sm btn-warning me-1" title="Sửa">
+                            <i class="fas fa-edit"></i>
+                        </a>
+                        <a asp-action="Details" asp-route-id="@item.Id" class="btn btn-sm btn-info me-1" title="Chi Tiết">
+                            <i class="fas fa-eye"></i>
+                        </a>
+                        <a asp-action="Delete" asp-route-id="@item.Id" class="btn btn-sm btn-danger" title="Xóa">
+                            <i class="fas fa-trash"></i>
+                        </a>
+                    </td>
+                </tr>
+    }
+            </tbody>
+        </table>
+    </div>
+}

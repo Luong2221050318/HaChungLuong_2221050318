@@ -1,0 +1,47 @@
+@model IEnumerable<InventoryManagement.Models.ImportSlip>
+
+@{
+    ViewData["Title"] = "Danh Sách Phiếu Nhập";
+}
+
+<h1>Danh Sách Phiếu Nhập</h1>
+
+<p>
+    <a asp-action="Create" class="btn btn-primary">Thêm Mới</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.NgàyNhập)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.NhàCungCấp.Tên)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.GhiChú)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.NgàyNhập)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.NhàCungCấp.Tên)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.GhiChú)
+            </td>
+            <td>
+                <a asp-action="Edit" asp-route-id="@item.Id" class="btn btn-sm btn-warning">Sửa</a> |
+                <a asp-action="Details" asp-route-id="@item.Id" class="btn btn-sm btn-info">Chi Tiết</a> |
+                <a asp-action="Delete" asp-route-id="@item.Id" class="btn btn-sm btn-danger">Xóa</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

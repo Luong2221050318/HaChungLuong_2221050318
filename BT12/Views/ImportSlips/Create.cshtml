@@ -1,0 +1,48 @@
+@model InventoryManagement.Models.ImportSlip
+
+@{
+    ViewData["Title"] = "Thêm Phiếu Nhập";
+}
+
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <h1><i class="fas fa-plus text-primary me-2"></i>Thêm Phiếu Nhập</h1>
+    <a asp-action="Index" class="btn btn-secondary">
+        <i class="fas fa-arrow-left me-2"></i>Quay Lại
+    </a>
+</div>
+
+<div class="row">
+    <div class="col-md-8">
+        <div class="card">
+            <div class="card-body">
+                <form asp-action="Create">
+                    <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+                    <div class="mb-3">
+                        <label asp-for="NgàyNhập" class="form-label"></label>
+                        <input asp-for="NgàyNhập" class="form-control" type="date" />
+                        <span asp-validation-for="NgàyNhập" class="text-danger"></span>
+                    </div>
+                    <div class="mb-3">
+                        <label asp-for="NhàCungCấpId" class="form-label"></label>
+                        <select asp-for="NhàCungCấpId" class="form-select" asp-items="ViewBag.NhàCungCấpId"></select>
+                        <span asp-validation-for="NhàCungCấpId" class="text-danger"></span>
+                    </div>
+                    <div class="mb-3">
+                        <label asp-for="GhiChú" class="form-label"></label>
+                        <textarea asp-for="GhiChú" class="form-control" rows="3"></textarea>
+                        <span asp-validation-for="GhiChú" class="text-danger"></span>
+                    </div>
+                    <div class="d-grid">
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-save me-2"></i>Tạo Mới
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

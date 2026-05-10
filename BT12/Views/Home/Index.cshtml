@@ -1,0 +1,67 @@
+@{
+    ViewData["Title"] = "Trang Chủ";
+}
+
+<div class="text-center mb-5">
+    <h1 class="display-4">Chào Mừng Đến Với Quản Lý Kho Thiết Bị Điện Tử</h1>
+    <p class="lead">Quản lý kho thiết bị điện tử của bạn một cách hiệu quả và chuyên nghiệp.</p>
+</div>
+
+<div class="row mb-4">
+    <div class="col-md-4 mb-4">
+        <div class="card h-100">
+            <div class="card-body text-center">
+                <i class="fas fa-truck fa-3x text-primary mb-3"></i>
+                <h5 class="card-title">Nhà Cung Cấp</h5>
+                <p class="card-text">Quản lý thông tin nhà cung cấp một cách dễ dàng.</p>
+                <div class="d-grid gap-2 d-sm-flex justify-content-sm-center">
+                    <a class="btn btn-primary" asp-controller="Suppliers" asp-action="Index">Xem Danh Sách</a>
+                    <a class="btn btn-outline-secondary" asp-controller="Suppliers" asp-action="Create">Thêm Nhà Cung Cấp</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4 mb-4">
+        <div class="card h-100">
+            <div class="card-body text-center">
+                <i class="fas fa-cogs fa-3x text-success mb-3"></i>
+                <h5 class="card-title">Loại Thiết Bị</h5>
+                <p class="card-text">Phân loại và quản lý các loại thiết bị.</p>
+                <a class="btn btn-primary" asp-controller="DeviceTypes" asp-action="Index">Xem Danh Sách &raquo;</a>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4 mb-4">
+        <div class="card h-100">
+            <div class="card-body text-center">
+                <i class="fas fa-boxes fa-3x text-info mb-3"></i>
+                <h5 class="card-title">Thiết Bị</h5>
+                <p class="card-text">Theo dõi và quản lý thiết bị trong kho.</p>
+                <a class="btn btn-primary" asp-controller="Devices" asp-action="Index">Xem Danh Sách &raquo;</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row">
+    <div class="col-md-6 mb-4">
+        <div class="card h-100">
+            <div class="card-body text-center">
+                <i class="fas fa-arrow-down fa-3x text-warning mb-3"></i>
+                <h5 class="card-title">Phiếu Nhập</h5>
+                <p class="card-text">Quản lý các phiếu nhập kho và chi tiết nhập.</p>
+                <a class="btn btn-primary" asp-controller="ImportSlips" asp-action="Index">Xem Danh Sách &raquo;</a>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-6 mb-4">
+        <div class="card h-100">
+            <div class="card-body text-center">
+                <i class="fas fa-arrow-up fa-3x text-danger mb-3"></i>
+                <h5 class="card-title">Phiếu Xuất</h5>
+                <p class="card-text">Quản lý các phiếu xuất kho và chi tiết xuất.</p>
+                <a class="btn btn-primary" asp-controller="ExportSlips" asp-action="Index">Xem Danh Sách &raquo;</a>
+            </div>
+        </div>
+    </div>
+</div>
