@@ -7,7 +7,6 @@ D:\Phát Triển Phần Mềm Quản Lý\DemoMVC\obj\Debug\net10.0\DemoMVC.cspro
 D:\Phát Triển Phần Mềm Quản Lý\DemoMVC\obj\Debug\net10.0\DemoMVC.MvcApplicationPartsAssemblyInfo.cache
 D:\Phát Triển Phần Mềm Quản Lý\DemoMVC\obj\Debug\net10.0\DemoMVC.RazorAssemblyInfo.cache
 D:\Phát Triển Phần Mềm Quản Lý\DemoMVC\obj\Debug\net10.0\DemoMVC.RazorAssemblyInfo.cs
-D:\Phát Triển Phần Mềm Quản Lý\DemoMVC\obj\Debug\net10.0\DemoMVC.sourcelink.json
 D:\Phát Triển Phần Mềm Quản Lý\DemoMVC\bin\Debug\net10.0\appsettings.Development.json
 D:\Phát Triển Phần Mềm Quản Lý\DemoMVC\bin\Debug\net10.0\appsettings.json
 D:\Phát Triển Phần Mềm Quản Lý\DemoMVC\bin\Debug\net10.0\DemoMVC.staticwebassets.runtime.json
@@ -365,3 +364,9 @@ D:\Phát Triển Phần Mềm Quản Lý\DemoMVC\bin\Debug\net10.0\runtimes\win-
 D:\Phát Triển Phần Mềm Quản Lý\DemoMVC\bin\Debug\net10.0\runtimes\win-arm64\native\e_sqlite3.dll
 D:\Phát Triển Phần Mềm Quản Lý\DemoMVC\bin\Debug\net10.0\runtimes\win-x64\native\e_sqlite3.dll
 D:\Phát Triển Phần Mềm Quản Lý\DemoMVC\bin\Debug\net10.0\runtimes\win-x86\native\e_sqlite3.dll
+D:\Phát Triển Phần Mềm Quản Lý\DemoMVC\bin\Debug\net10.0\Bogus.dll
+D:\Phát Triển Phần Mềm Quản Lý\DemoMVC\obj\Debug\net10.0\compressed\xx5bcbleuj-{0}-5ipweew5fc-5ipweew5fc.gz
+D:\Phát Triển Phần Mềm Quản Lý\DemoMVC\obj\Debug\net10.0\compressed\2312q9nss8-{0}-5ipweew5fc-5ipweew5fc.gz
+D:\Phát Triển Phần Mềm Quản Lý\DemoMVC\obj\Debug\net10.0\compressed\aftfyw5o4e-{0}-5ipweew5fc-5ipweew5fc.gz
+D:\Phát Triển Phần Mềm Quản Lý\DemoMVC\obj\Debug\net10.0\compressed\s0y2bankus-{0}-5ipweew5fc-5ipweew5fc.gz
+D:\Phát Triển Phần Mềm Quản Lý\DemoMVC\obj\Debug\net10.0\compressed\5mydek1bzi-{0}-mxr4dwvji8-mxr4dwvji8.gz
